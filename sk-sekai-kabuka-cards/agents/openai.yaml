@@ -1,0 +1,4 @@
+interface:
+  display_name: "SK Sekai Kabuka Cards"
+  short_description: "世界の株価カードを抽出して結合PNGを作成"
+  default_prompt: "Use $sk-sekai-kabuka-cards to generate a combined PNG of selected sekai-kabuka.com market cards."

@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate_cards.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Index Fund Post"
+  short_description: "Draft Japanese index-fund X posts"
+  default_prompt: "Use $x-index-fund-post to draft a Japanese X post for index-fund forecast data."
